@@ -1,0 +1,22 @@
+# BOVIPRED API - Dependencias de Python
+# Instalación: pip install -r requirements.txt
+
+# Framework web
+Flask==3.0.0
+flask-cors==4.0.0
+
+# Machine Learning
+scikit-learn==1.6.1
+xgboost==2.0.3
+imbalanced-learn==0.12.0
+
+# Procesamiento de datos
+pandas==2.2.0
+numpy==1.26.3
+
+# Serialización de modelos
+joblib==1.3.2
+
+
+# Utilidades
+python-dotenv==1.0.0
